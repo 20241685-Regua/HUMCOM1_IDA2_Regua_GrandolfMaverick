@@ -1,0 +1,66 @@
+﻿Design Notes: UB FINDR
+Name: Regua, Grandolf Maverick
+Section: IDA-2
+Course: HUMCOM1
+1. Target Audience
+This website is designed for University of Baguio students who have lost personal belongings or found items inside the campus. It is also for students who want to report missing items, check the list of found belongings, and learn how to claim their lost items.
+The website uses simple language, clear navigation, and an organized layout so students can easily understand and use it. Its design is student-friendly and accessible, especially for visitors using mobile phones.
+2. Persuasive Goal
+Goal: I want University of Baguio students to use UB FINDR to report lost items, check found belongings, and follow the proper steps to recover their missing possessions.
+Persuasive elements used:
+1. Benefit statements: The Home page explains how UB FINDR helps students save time and makes finding lost belongings easier.
+2. Call-to-action buttons: Buttons such as "Browse Items," "Report an Item," and "Claim Item" encourage students to use the website.
+3. Search feature: The search function helps students find specific lost or found belongings more easily.
+4. Clear instructions: The Claim page provides information about the process of claiming recovered items.
+5. Organized information: Separate Lost and Found pages help students quickly identify the information they need.
+3. Accessibility Self-Check
+Principle
+	Page / element
+	Barrier found
+	Fix made
+	Perceivable
+	All pages
+	Images may not be understandable without descriptions.
+	Added alternative text (alt text) to meaningful images.
+	Operable
+	Navigation bar and buttons
+	Some users may have difficulty navigating using a keyboard.
+	Added visible focus styles and clear navigation links.
+	Understandable
+	Report and Claim pages
+	Users may not understand what information they need to provide.
+	Used simple instructions, clear labels, and helpful descriptions.
+	Robust
+	All pages and forms
+	Missing page information and unlabeled form fields may affect accessibility.
+	Used proper HTML structure, page titles, language attributes, and form labels.
+	4. Design Trade-offs
+1. Simple and consistent page layout.
+   * Chose: A consistent header, navigation bar, content area, and footer across the website.
+   * Gave up: Giving every page a completely different design.
+   * Why: It makes the website easier to navigate and helps students become familiar with its layout.
+2. Organized item cards and images.
+   * Chose: Using item cards with pictures and short descriptions.
+   * Gave up: Displaying too much information in one section.
+   * Why: It makes lost and found items easier to browse and understand, especially on smaller screens.
+3. Simple website features.
+   * Chose: Building the project using HTML, CSS, and basic JavaScript.
+   * Gave up: Adding complicated features such as user accounts and a database.
+   * Why: It keeps the project manageable for an individual student while focusing on its main purpose.
+5. Ethical Consideration
+UB FINDR is designed to help University of Baguio students reconnect with their lost belongings. The website should protect users' personal information and avoid displaying sensitive details publicly.
+Students should provide accurate descriptions when reporting lost or found items. The website should also remind users to verify ownership before claiming an item.
+The project is a school prototype. Any sample item information is for demonstration purposes. If the forms are not connected to a database or backend, submitted information is not permanently stored.
+6. Credits
+The following sources should be credited for information, images, icons, videos, and other materials used in the project.
+* University of Baguio – Official website and university information: https://www.ubaguio.edu/
+* [Add the actual websites and references used for your lost-and-found information.]
+* [Add the original sources of your images and icons.]
+* [Add the video sources used on your website, if applicable.]
+7. Tools Used
+* Visual Studio Code – For writing and editing the website code.
+* HTML – For creating the structure of the website.
+* CSS – For designing the layout, colors, and appearance.
+* JavaScript – For basic website interactions and functionality.
+* Git and GitHub – For version control and hosting the project repository.
+* Claude Code – An AI coding assistant used to help with coding, debugging, and improving the website.
