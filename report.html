@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report an Item | UB FINDR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="10" r="7"/><line x1="9" y1="15" x2="3" y2="21"/></svg>
+      <h1>UB FINDR</h1>
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open or close the menu">
+    <label for="menu-toggle" class="menu-btn">Menu <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></label>
+    <nav aria-label="Main navigation">
+      <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="lost.html" >LOST</a></li>
+          <li><a href="found.html">FOUND</a></li>
+          <li><a href="report.html" aria-current="page" >REPORT</a></li>
+          <li><a href="claim.html">CLAIM</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page">
+      <h2 class="page-title">Report an Item</h2>
+      <section class="panel">
+        <form action="#" method="post">
+          <div class="form-row">
+            <div><label for="first">First Name</label><input type="text" id="first" name="first" autocomplete="given-name"></div>
+            <div><label for="last">Last Name</label><input type="text" id="last" name="last" autocomplete="family-name"></div>
+            <div><label for="status">LOST/FOUND</label>
+              <select id="status" name="status"><option>Lost</option><option>Found</option></select></div>
+          </div>
+          <div class="form-row">
+            <div><label for="email">Email Address</label><input type="email" id="email" name="email" autocomplete="email"></div>
+            <div><label for="category">Category</label><input type="text" id="category" name="category"></div>
+            <div><label for="location">Location</label><input type="text" id="location" name="location"></div>
+          </div>
+          <div class="form-split">
+            <div><label for="description">Description</label><textarea id="description" name="description" rows="5"></textarea></div>
+            <div><label for="photo">Photos</label><input type="file" id="photo" name="photo" accept="image/*"></div>
+          </div>
+          <button class="btn wide" type="submit">Post item</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026  &middot; UB FINDR, University of Baguio</p>
+  </footer>
+</body>
+</html>
